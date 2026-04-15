@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>China X1 Visa Guide – CEIBS Global MiM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --ceibs-red: #E02629;
+            --ceibs-blue: #002F7B;
+            --red-light: rgba(224, 38, 41, 0.08);
+            --blue-light: rgba(0, 47, 123, 0.06);
+            --bg-warm: #FDF9F4;
+            --card-white: #FFFFFF;
+            --border-soft: #EFE5DC;
+            --text-dark: #2C2A27;
+            --text-mid: #6B5E4F;
+        }
+
+        body {
+            background-color: var(--bg-warm);
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.5;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .program-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid var(--ceibs-red);
+        }
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--ceibs-red), var(--ceibs-blue));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+        .logo-text h2 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--ceibs-blue);
+            line-height: 1.2;
+        }
+        .logo-text p {
+            font-size: 0.7rem;
+            color: #8B7A66;
+            letter-spacing: 0.5px;
+        }
+        .badge-gmim {
+            background: var(--red-light);
+            padding: 0.4rem 1rem;
+            border-radius: 100px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--ceibs-red);
+            border: 1px solid rgba(224,38,41,0.2);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--ceibs-blue) 0%, #1a3f6e 100%);
+            border-radius: 2rem;
+            padding: 2.5rem 2rem;
+            margin-bottom: 2.5rem;
+            color: white;
+            box-shadow: 0 12px 24px -12px rgba(0,0,0,0.2);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(224,38,41,0.15) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        .hero h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            letter-spacing: -0.3px;
+        }
+        .hero p {
+            font-size: 1rem;
+            opacity: 0.9;
+            max-width: 85%;
+        }
+        .hero-badge {
+            display: inline-block;
+            background: rgba(224,38,41,0.85);
+            border-radius: 100px;
+            padding: 0.3rem 1rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+        .card {
+            background: var(--card-white);
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+            border: 1px solid var(--border-soft);
+            transition: all 0.2s;
+        }
+        .card:hover {
+            border-color: #d6c9bb;
+            box-shadow: 0 12px 20px -12px rgba(0, 47, 123, 0.12);
+        }
+        .card-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        .card h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            color: var(--ceibs-blue);
+        }
+        .card ul, .card p {
+            font-size: 0.9rem;
+            color: #4F5A65;
+        }
+        .card li {
+            margin-left: 1.2rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .section-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin: 2rem 0 1rem 0;
+            padding-left: 0.5rem;
+            border-left: 5px solid var(--ceibs-red);
+            color: var(--ceibs-blue);
+        }
+
+        .step-container {
+            background: var(--card-white);
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            border: 1px solid var(--border-soft);
+        }
+        .step-item {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px dashed #f0e4d8;
+            padding-bottom: 1.2rem;
+        }
+        .step-num {
+            width: 36px;
+            height: 36px;
+            background: var(--ceibs-red);
+            color: white;
+            border-radius: 40px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        .step-content h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+            color: var(--ceibs-blue);
+        }
+        .step-content p {
+            font-size: 0.9rem;
+            color: #5F6C7A;
+        }
+
+        .warning-box {
+            background: #fff8e7;
+            border-left: 5px solid #e6a017;
+            padding: 1.2rem 1.5rem;
+            border-radius: 1rem;
+            margin: 1.8rem 0;
+        }
+        .important-box {
+            background: var(--blue-light);
+            border-left: 5px solid var(--ceibs-blue);
+            padding: 1.2rem 1.5rem;
+            border-radius: 1rem;
+            margin: 1.8rem 0;
+        }
+        .hospital-card {
+            background: linear-gradient(135deg, #FEF7E8 0%, #FFFCF5 100%);
+            border-left: 5px solid var(--ceibs-red);
+            padding: 1.5rem;
+            border-radius: 1.2rem;
+            margin: 1rem 0;
+        }
+
+        .table-doc {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+            font-size: 0.9rem;
+        }
+        .table-doc th, .table-doc td {
+            border: 1px solid #e2e8f0;
+            padding: 0.75rem;
+            text-align: left;
+            vertical-align: top;
+        }
+        .table-doc th {
+            background: #f1f5f9;
+            font-weight: 600;
+            color: var(--ceibs-blue);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            font-size: 0.75rem;
+            color: #B7A48E;
+            border-top: 1px solid #EDE2D7;
+            padding-top: 2rem;
+        }
+
+        .ceibs-footer-note {
+            background: var(--red-light);
+            padding: 0.8rem;
+            border-radius: 2rem;
+            text-align: center;
+            font-size: 0.8rem;
+            margin-top: 1.5rem;
+            color: var(--ceibs-blue);
+        }
+
+        @media (max-width: 680px) {
+            .hero p { max-width: 100%; }
+            .step-item { flex-direction: column; }
+            .step-num { width: 32px; height: 32px; font-size: 0.9rem; }
+            .program-header { flex-direction: column; align-items: flex-start; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- CEIBS Global MiM Header -->
+    <div class="program-header">
+        <div class="logo-area">
+            <div class="logo-icon">GMiM</div>
+            <div class="logo-text">
+                <h2>CEIBS Global MiM</h2>
+                <p>China Europe International Business School · Master in Management | Shanghai Campus</p>
+            </div>
+        </div>
+        <div class="badge-gmim">🇨🇳 X1 Visa Guide · International Student Edition 2026</div>
+    </div>
+
+    <!-- hero section -->
+    <div class="hero">
+        <div class="hero-badge">📍 CEIBS Shanghai Campus · 699 Hongfeng Road, Pudong</div>
+        <h1>China X1 Student Visa Guide<br>CEIBS Global MiM International Student Edition</h1>
+        <p>Tailored for non-Chinese passport holders of CEIBS Global MiM — a complete guide covering visa application, post-arrival medical examination, residence permit, and the nearest medical center and exit-entry bureau.</p>
+    </div>
+
+    <!-- quick info cards -->
+    <div class="info-grid">
+        <div class="card">
+            <div class="card-icon">📌</div>
+            <h3>Visa Snapshot</h3>
+            <ul>
+                <li><strong>Visa Type:</strong> X1 (Long-term study, >180 days)</li>
+                <li><strong>Validity:</strong> Usually single entry, 30-day stay upon arrival</li>
+                <li><strong>Key Action:</strong> Apply for Residence Permit within 30 days after entry</li>
+                <li><strong>JW202 Form:</strong> Electronic file issued by CEIBS Global MiM Program Office after admission letter</li>
+                <li><strong>Processing Time:</strong> X1 visa: 7–15 working days; Residence Permit: 7 working days</li>
+            </ul>
+        </div>
+        <div class="card">
+            <div class="card-icon">✅</div>
+            <h3>Who Should Apply</h3>
+            <ul>
+                <li>CEIBS Global MiM non-Chinese passport holders</li>
+                <li>Exchange students staying >180 days</li>
+                <li>Long-term language program students</li>
+                <li>CSC or CEIBS scholarship recipients</li>
+                <li>Visiting scholars enrolled in Shanghai-based programs</li>
+            </ul>
+        </div>
+        <div class="card">
+            <div class="card-icon">⚠️</div>
+            <h3>Critical Reminders</h3>
+            <ul>
+                <li>Passport valid ≥6 months beyond intended stay (18 months recommended)</li>
+                <li>X1 visa allows only 30-day stay after entry; must apply for residence permit immediately</li>
+                <li>All students staying >1 year must complete medical verification at designated center</li>
+                <li>Overstay: 500 RMB/day fine, possible deportation</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 1. required documents -->
+    <div class="section-title">📑 1. Required Documents (Submit at Chinese Embassy/Consulate Abroad)</div>
+    <div class="step-container">
+        <table class="table-doc">
+            <thead>
+                <tr><th>Document</th><th>Requirements for CEIBS Global MiM Students</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>✔️ Passport</td><td>Valid at least 6 months beyond intended stay (18 months recommended), at least one blank page</td></tr>
+                <tr><td>✔️ Visa Application Form</td><td>Online COVA form, printed and signed</td></tr>
+                <tr><td>✔️ Photo</td><td>Recent color photo, white background, 33×48mm</td></tr>
+                <tr><td>✔️ CEIBS Admission Letter</td><td>Original letter from CEIBS</td></tr>
+                <tr><td>✔️ JW202 Form</td><td>Electronic file issued by CEIBS Global MiM Program Office (after admission)</td></tr>
+                <tr><td>✔️ Medical Examination Record</td><td>If required by embassy; original records needed for verification in Shanghai</td></tr>
+                <tr><td>✔️ Proof of Legal Residence</td><td>If applying outside home country, valid visa/residence permit of that country</td></tr>
+            </tbody>
+        </table>
+        <div class="important-box">
+            <strong>💡 CEIBS Global MiM Note:</strong> The Program Office coordinates with the Foreign Affairs Office to issue JW202 electronic files. Check all details (name, passport number) upon receipt.
+        </div>
+    </div>
+
+    <!-- 2. step-by-step application process -->
+    <div class="section-title">🔄 2. Step-by-Step Application Process (Overseas)</div>
+    <div class="step-container">
+        <div class="step-item"><div class="step-num">1</div><div class="step-content"><h4>Receive CEIBS Admission Documents</h4><p>Admission Letter + JW202 electronic file.</p></div></div>
+        <div class="step-item"><div class="step-num">2</div><div class="step-content"><h4>Complete Medical Exam (if required)</h4><p>If required by the embassy, complete the Foreigner Physical Examination Form and bring all original documents (including X-ray films) to Shanghai for verification.</p></div></div>
+        <div class="step-item"><div class="step-num">3</div><div class="step-content"><h4>Fill Visa Application & Book Appointment</h4><p>Complete COVA form online, print, sign, and schedule appointment at Chinese embassy/consulate or visa center.</p></div></div>
+        <div class="step-item"><div class="step-num">4</div><div class="step-content"><h4>Submit Documents & Biometrics</h4><p>Attend appointment, submit originals and copies, provide 10 fingerprints (exemptions: under 14, over 70).</p></div></div>
+        <div class="step-item"><div class="step-num">5</div><div class="step-content"><h4>Pay Fees & Collect X1 Visa</h4><p>Fees vary by nationality ($60–160). Processing: 7–10 working days.</p></div></div>
+    </div>
+
+    <!-- 3. after arrival in Shanghai: critical steps -->
+    <div class="section-title">🏠 3. After Arrival in Shanghai: Critical Steps (CEIBS Students)</div>
+    <div class="step-container">
+        <div class="warning-box">
+            <strong>⚠️ CRITICAL: X1 visa allows only 30 days of stay.</strong> Apply for the <strong>Residence Permit for Study</strong> at the Shanghai Exit-Entry Administration Bureau within 30 days of entry. Students must apply in person; CEIBS Foreign Affairs Office provides guidance.
+        </div>
+        <div class="step-item"><div class="step-num">①</div><div class="step-content"><h4>Temporary Residence Registration (within 24 hours)</h4><p>Register online via “一网通办” (zwdt.sh.gov.cn) or “随申办” app by searching “境外人员住宿登记”. Alternatively, visit Jinqiao Police Station (735 Jinqiao Road, Pudong) for in-person registration.</p></div></div>
+        <div class="step-item"><div class="step-num">②</div><div class="step-content"><h4>Medical Examination or Verification</h4><p>Go to Shanghai International Travel Healthcare Center Pudong Branch for medical exam or verification of overseas medical records.</p></div></div>
+        <div class="step-item"><div class="step-num">③</div><div class="step-content"><h4>Submit Residence Permit Application</h4><p>Bring passport (with X1 visa), admission letter, JW202 printed copy, accommodation registration, health certificate, and photo to <strong>Shanghai Exit-Entry Administration Bureau (1500 Minsheng Road, Pudong)</strong>. Processing: 7 working days.</p></div></div>
+        <div class="step-item"><div class="step-num">④</div><div class="step-content"><h4>Collect Residence Permit</h4><p>The permit (sticker in passport) allows multiple entries during your study period (up to 2 years). Keep it safe.</p></div></div>
+    </div>
+
+    <!-- 4. Nearest medical center to CEIBS Shanghai Campus -->
+    <div class="section-title">🏥 4. Nearest Designated Medical Examination Center</div>
+    <div class="step-container">
+        <div class="hospital-card">
+            <h4 style="color: var(--ceibs-red); margin-bottom: 0.75rem;">📍 Shanghai International Travel Healthcare Center Pudong Branch</h4>
+            <p><strong>Address:</strong> 2090 Jinqiao Road, Pudong New Area, Shanghai<br>
+            <strong>Phone:</strong> 021-62687348<br>
+            <strong>Distance from CEIBS:</strong> ~15 minutes walk from Jinke Road entrance<br>
+            <strong>Service Hours:</strong> Monday–Friday, 8:00–11:00 AM (except public holidays)<br>
+            <strong>Appointment:</strong> Fully预约-based via WeChat mini program<br>
+            <strong>Documents Required:</strong> Passport (original + copy), CEIBS admission letter or student ID, 4 passport-sized photos (2-inch, white background), overseas medical exam records (if any)<br>
+            <strong>Fee:</strong> Approximately 500 RMB (subject to change)<br>
+            <strong>Important:</strong> Fast for at least 5 hours before the exam. If you have overseas medical records less than 6 months old, bring all originals for verification to avoid re-examination.</p>
+            
+            <div style="margin-top: 1rem; padding-top: 0.8rem; border-top: 1px dashed #E8DDD2;">
+                <p><strong>📱 Official Appointment Method:</strong><br>
+                Open WeChat, search for mini program <strong>“上海国际旅行卫生保健中心”</strong> to make a reservation.</p>
+                <p style="margin-top: 0.5rem; font-size: 0.85rem;">➡️ After entering the mini program, select <strong>“Pudong Branch”</strong> → <strong>“Overseas Personnel Entry Medical Examination”</strong> to book.<br>
+                ⚠️ Appointments are mandatory; book at least 2 weeks in advance. Bring your passport, admission letter, and 4 photos.</p>
+                <p style="margin-top: 0.5rem; font-size: 0.8rem; color: var(--ceibs-blue);">💡 If unable to book via WeChat, call 021-62687348 for assistance.</p>
+            </div>
+        </div>
+        <div class="important-box" style="margin-top: 0.5rem;">
+            <strong>🚌 Getting There:</strong> From CEIBS Shanghai Campus (699 Hongfeng Road), take the <strong>Jinke Road entrance</strong>. Walk or bike to 2090 Jinqiao Road — about 15 minutes. Plan ahead and arrive early.
+        </div>
+    </div>
+
+    <!-- 5. fees, processing time & extensions -->
+    <div class="section-title">💰 5. Fees, Processing Time & Residence Permit Extension</div>
+    <div class="info-grid">
+        <div class="card"><h3>X1 Visa Fee (Overseas)</h3><p>Varies by nationality: $60–160 USD. Expedited service available at extra cost.</p></div>
+        <div class="card"><h3>Residence Permit Fee (Shanghai)</h3><p>Approx. 400 RMB for 1 year, 800 RMB for 2 years (subject to official rates).</p></div>
+        <div class="card"><h3>Processing Time</h3><p>X1 visa: 7–15 working days; Residence Permit: 7 working days after submission.</p></div>
+        <div class="card"><h3>Extension & Renewal</h3><p>Apply for extension at least 30 days before expiry with CEIBS enrollment certificate, accommodation registration, and passport.</p></div>
+    </div>
+
+    <!-- 6. work, internship & dependents -->
+    <div class="section-title">👥 6. Work, Internship & Dependents (S1/S2 Visas)</div>
+    <div class="step-container">
+        <div class="important-box">
+            <strong>📌 Work/Internship Regulations:</strong> Students with residence permits may take internships or part-time jobs only with school approval and annotation from the Exit-Entry Bureau. Unauthorized work is illegal.
+        </div>
+        <p><strong>👪 Family Members (spouse, minor children):</strong> May apply for <strong>S1 (long-term)</strong> or <strong>S2 (short-term)</strong> visas to accompany the student. After arrival, complete accommodation registration and apply for residence permit within 30 days. Required documents: notarized relationship certificate, student’s residence permit copy, invitation letter, etc.</p>
+        <p style="margin-top: 0.8rem;"><strong>🏥 Health Insurance:</strong> CEIBS requires all international students to have valid medical insurance covering their study period in China. Proof may be required for residence permit applications.</p>
+    </div>
+
+    <!-- 7. common pitfalls & rejection prevention -->
+    <div class="section-title">🚨 7. Common Mistakes & How to Avoid Rejection</div>
+    <div class="step-container">
+        <ul style="margin-left: 1.5rem; margin-bottom: 0.5rem;">
+            <li><strong>❌ Incomplete or outdated medical records:</strong> Overseas medical records must be verified at the Pudong branch; bring all original documents including X-ray films.</li>
+            <li><strong>❌ Late accommodation registration:</strong> Register within 24 hours via the online platform to avoid fines.</li>
+            <li><strong>❌ Overstaying the 30-day period:</strong> Overstay results in 500 RMB/day fines and may affect future visa applications.</li>
+            <li><strong>❌ Missing JW202 electronic file:</strong> Print and bring the JW202 file with you; it is essential for both X1 visa and residence permit applications.</li>
+            <li><strong>❌ Passport validity:</strong> Ensure your passport is valid for at least 6 months beyond your intended stay (18 months recommended).</li>
+        </ul>
+        <div class="warning-box" style="margin-top: 1rem;">
+            <strong>📢 Important Note:</strong> Visa policies may vary by country. Always check the official website of the Chinese embassy or consulate in your home country. This guide is for reference only.
+        </div>
+    </div>
+
+    <!-- 8. FAQs -->
+    <div class="section-title">❓ 8. Frequently Asked Questions</div>
+    <div class="info-grid">
+        <div class="card"><h3>How early can I enter China with an X1 visa?</h3><p>X1 visas are typically issued 30–90 days before the semester starts. You may enter within the visa’s validity, but must apply for the residence permit within 30 days of arrival.</p></div>
+        <div class="card"><h3>Can overseas medical records be used in Shanghai?</h3><p>Yes. Bring all original records (including X-ray films) to the Pudong branch for verification. If approved, no re-examination is needed.</p></div>
+        <div class="card"><h3>Is the X1 visa multiple-entry?</h3><p>The X1 visa is usually single-entry. After obtaining the residence permit, you may travel in and out of China multiple times.</p></div>
+        <div class="card"><h3>What government offices are near CEIBS Shanghai Campus?</h3><p>Exit-Entry Bureau: 1500 Minsheng Road; Jinqiao Police Station: 735 Jinqiao Road (in-person registration); Medical Center: 2090 Jinqiao Road (15-min walk from Jinke Road entrance).</p></div>
+        <div class="card"><h3>Can I register my accommodation online?</h3><p>Yes. Use the “一网通办” platform (zwdt.sh.gov.cn) or “随申办” app to complete temporary residence registration online.</p></div>
+    </div>
+
+    <!-- official resources -->
+    <div class="important-box">
+        <strong>🔗 Official Resources:</strong><br>
+        🏥 <strong>Medical Appointment (Pudong Branch):</strong> WeChat mini program “上海国际旅行卫生保健中心”.<br>
+        📝 <strong>Online Accommodation Registration:</strong> “一网通办” (zwdt.sh.gov.cn) or “随申办” app, search “境外人员住宿登记”.<br>
+        🎓 <strong>CEIBS Official Website:</strong> https://www.ceibs.edu<br><br>
+        <strong>📌 Chinese Embassy/Consulate Information:</strong> Visit the official website of the <strong>Chinese Embassy or Consulate in your home country</strong> for the most up-to-date visa forms, appointment procedures, and document requirements. You can find links through the Ministry of Foreign Affairs website (www.mfa.gov.cn) under “Diplomatic Missions”.
+    </div>
+
+    <div class="ceibs-footer-note">
+        🎓 CEIBS Global MiM · China Depth, Global Breadth · Tailored visa guidance for Shanghai-based international students
+    </div>
+
+    <footer>
+        <p>© 2026 CEIBS Global MiM – X1 Visa Guide (Shanghai Campus Edition). Information compiled from official embassy sources, Shanghai Exit-Entry Administration policies, and CEIBS Foreign Affairs Office guidelines.</p>
+        <p style="margin-top: 0.5rem; font-weight: 500;">⚠️ Important: Visa policies vary by country. Always refer to the official website of the Chinese embassy or consulate in your country of residence. This guide is for reference only.</p>
+        <p style="margin-top: 0.5rem;">Last updated: April 2026 · For CEIBS Global MiM students entering Fall 2026 and beyond</p>
+    </footer>
+</div>
+</body>
+</html>
